@@ -12,14 +12,16 @@
 
 <h2>Checked on your phone</h2><p>Messages and links you paste or share into ScamGuard are checked on your phone. If you turn on automatic checking (ScamGuard Plus), ScamGuard reads the text of notifications from messaging and email apps on your phone to check them, and can hide a notification from a sender you reported. When ScamGuard is your call screening app, it compares the number of an incoming call from someone not in your contacts with the scam list on your phone. Alert history, trusted senders and your list of reported numbers are stored on your phone. Checking a message does not upload it. We do not read your contacts or your call log.</p>
 
+<h2>Apps on your phone</h2><p>"Check my apps" looks at the apps on your phone that have an icon or ask for powerful access: which store installed each one, what access it has (such as screen control, text messages or notifications), and, for apps from outside the app stores, a fingerprint (SHA-256) of the app's file. It also asks Google Play Protect on your phone which apps it rated harmful and whether it is on. An app file (APK) you check is read on your phone without being installed or uploaded. All of this is compared with lists kept on your phone: your app list and these fingerprints are not sent to us. If ScamGuard has notification access, it also notices from notifications when a remote-control app starts a session, when your screen is shared during a call, and when an app is given control of your screen, so it can warn you; this information stays on your phone.</p>
 <h2>Downloads</h2><p>About once a day with Plus, or once a week without it, and when you open the app, ScamGuard downloads a list of scam websites, numbers, known scam messages and official numbers from our server, hosted by Supabase. As with any download, the server and hosting provider receive your IP address and standard request information.</p>
 
 <h2>Short links</h2><p>If a message you check (including a message checked automatically) contains a short link, ScamGuard visits that link to find the website it leads to. The link service sees your IP address and that the link was visited.</p>
 
-<h2>Information you choose to share</h2><p>Sharing is off until you turn it on in Settings.</p>
+<h2>Information you choose to share</h2><p>Sharing is off until you turn it on in Settings, except a scam app report, which asks you each time.</p>
 <ul><li><b>Reports</b> ("Share my reports"): phone numbers, email addresses and website names you report or mark as safe, the note you write about a number, the type of scam and the reason ScamGuard showed for a message you report, and a random identifier created for your installation (sent as a one-way hash). To stop one person from posing as many phones, the server also keeps a one-way hash of the network your report came from (not your IP address itself), and deletes it with the report. Contact names are not sent.</li>
-<li><b>Message text</b>: only when you choose to share the text of a message you report, up to 400 characters of that message and the same identifier. Our server replaces numbers with 0 before storing it, and keeps it with the report so a reviewer can see why it was reported. Names, addresses or other details written in the text are not removed.</li></ul>
-<p>We use this information only to find and warn about scams. Websites and links are reviewed by hand before they are published to other users. If approved, a number, website or message text can appear in the list that all users download. Your note and your identifier are never published.</p>
+<li><b>Message text</b>: only when you choose to share the text of a message you report, up to 400 characters of that message and the same identifier. Our server replaces numbers with 0 before storing it, and keeps it with the report so a reviewer can see why it was reported. Names, addresses or other details written in the text are not removed.</li>
+<li><b>Scam app files</b>: only when you tap "Report as scam app" after checking an app file: the file's SHA-256 fingerprint, the app's name and the same identifier. The file itself is never sent.</li></ul>
+<p>We use this information only to find and warn about scams. Websites, links and app files are reviewed by hand before they are published to other users. If approved, a number, website, message text or app fingerprint can appear in the list that all users download. Your note and your identifier are never published.</p>
 
 <h2>Subscriptions</h2><p>ScamGuard Plus is sold through Google Play Billing. Google handles the payment; we receive no card or account details, only whether the subscription is active on your phone.</p>
 
@@ -40,12 +42,14 @@
 <p><b>生效日期：</b>2026 年 12 月 10 日</p>
 </div>
 <h2>喺你部手機上檢查</h2><p>你貼上或分享畀 ScamGuard 嘅訊息同連結，會喺你部手機上檢查。如你開啟自動檢查（ScamGuard Plus），ScamGuard 會讀取手機上通訊及電郵應用程式嘅通知文字作檢查，並可以隱藏你舉報過嘅發送者嘅通知。當 ScamGuard 係你嘅來電過濾應用程式，佢會將唔喺通訊錄嘅來電號碼同手機上嘅詐騙名單比對。警示記錄、信任嘅發送者同你舉報過嘅號碼都儲存喺你部手機。檢查訊息唔會上載訊息。我們唔會讀取你嘅通訊錄或通話記錄。</p>
+<h2>手機上嘅 App</h2><p>「檢查手機 App」會查看手機上有圖示或要求高度權限嘅 App：每個 App 由邊個商店安裝、擁有咩權限（例如控制螢幕、讀取短訊或通知），以及非商店安裝嘅 App 檔案指紋（SHA-256）。佢亦會向手機上嘅 Google Play 安全保護查詢佢評為有害嘅 App，同埋保護是否開啟。你檢查嘅 App 檔案（APK）會喺手機上讀取，唔會安裝或上載。以上全部同儲存喺手機上嘅名單比對：你嘅 App 清單同呢啲指紋唔會傳送畀我們。如 ScamGuard 有通知存取權，佢亦會從通知得知遙控 App 開始連線、通話期間螢幕被分享，或有 App 獲授權控制螢幕，以便警告你；呢啲資料只會留喺你部手機。</p>
 <h2>下載</h2><p>Plus 用戶大約每日一次、免費版每星期一次，以及開啟 App 時，ScamGuard 會由我們嘅伺服器（由 Supabase 託管）下載詐騙網站、號碼、已知詐騙訊息同官方號碼名單。同任何下載一樣，伺服器同託管商會收到你嘅 IP 地址同一般請求資料。</p>
 <h2>縮網址</h2><p>如檢查嘅訊息（包括自動檢查）含有縮網址，ScamGuard 會開啟該連結以找出真正嘅目的網站。連結服務會見到你嘅 IP 地址同連結被開啟。</p>
-<h2>你選擇分享嘅資料</h2><p>分享預設關閉，要喺「設定」開啟。</p>
+<h2>你選擇分享嘅資料</h2><p>分享預設關閉，要喺「設定」開啟；舉報詐騙 App 則每次都會先問你。</p>
 <ul><li><b>舉報</b>（「分享我的舉報」）：你舉報或標記為安全嘅電話號碼、電郵地址同網站名稱、你為號碼寫嘅備註、詐騙類型、ScamGuard 對所舉報訊息顯示嘅原因，以及為你嘅安裝建立嘅隨機識別碼（以單向雜湊傳送）。為防止一個人扮成多部手機，伺服器亦會保存你舉報時所用網絡嘅單向雜湊（並非 IP 地址本身），並隨舉報一併刪除。唔會傳送聯絡人姓名。</li>
-<li><b>訊息文字</b>：只限你選擇分享所舉報訊息嘅文字時，最多 400 字同上述識別碼。伺服器儲存前會將數字換成 0，並同舉報一齊保存，等審核員知道點解被舉報。文字入面嘅姓名、地址或其他資料唔會被刪除。</li></ul>
-<p>我們只會用呢啲資料嚟發現同警告詐騙。網站同連結會經人手審核先發佈畀其他用戶。審核通過後，號碼、網站或訊息文字可能會出現喺所有用戶下載嘅名單。你嘅備註同識別碼永不發佈。</p>
+<li><b>訊息文字</b>：只限你選擇分享所舉報訊息嘅文字時，最多 400 字同上述識別碼。伺服器儲存前會將數字換成 0，並同舉報一齊保存，等審核員知道點解被舉報。文字入面嘅姓名、地址或其他資料唔會被刪除。</li>
+<li><b>詐騙 App 檔案</b>：只限你檢查 App 檔案後按「舉報為詐騙 App」：檔案嘅 SHA-256 指紋、App 名稱同上述識別碼。檔案本身永不傳送。</li></ul>
+<p>我們只會用呢啲資料嚟發現同警告詐騙。網站、連結同 App 檔案會經人手審核先發佈畀其他用戶。審核通過後，號碼、網站、訊息文字或 App 指紋可能會出現喺所有用戶下載嘅名單。你嘅備註同識別碼永不發佈。</p>
 <h2>訂閱</h2><p>ScamGuard Plus 經 Google Play 結算系統銷售。付款由 Google 處理，我們唔會收到任何信用卡或帳戶資料，只知道你部手機上嘅訂閱是否有效。</p>
 <h2>我們唔會做嘅事</h2><p>冇廣告、追蹤、分析或帳戶，唔使用廣告 ID，唔會出售你嘅資料。</p>
 <h2>保存及刪除</h2><p>未發佈嘅舉報最多保存 90 日。如要求刪除舉報或已發佈項目（包括被誤列嘅你自己號碼），請電郵 <a href="mailto:dinowallet.cs@gmail.com">dinowallet.cs@gmail.com</a>。解除安裝 App 會刪除儲存喺手機上嘅資料。</p>
